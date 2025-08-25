@@ -1,0 +1,6 @@
+//current requirements
+pandas
+numpy
+scikit-learn
+prophet
+langchain
